@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THE NEXT WHY Publisher</title><meta name="description" content="A private desktop tool that uploads, schedules and reports on videos for the operator's own YouTube channels.">
+<link rel="stylesheet" href="style.css"></head><body><main>
+<header><nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a></nav></header>
+<h1>THE NEXT WHY Publisher</h1>
+<p class="mut">A private desktop publishing tool for the YouTube channels THE NEXT WHY and THE NEXT SKILL.</p>
+<h2>What it does</h2>
+<p>THE NEXT WHY Publisher is a Windows desktop application used by a single operator to manage the operator's own YouTube channels. It runs entirely on the operator's computer and talks only to Google's official APIs. It has no web service, no user accounts and no other users.</p>
+<ul>
+<li>Uploads finished videos and Shorts, and sets their title, description, tags, category, language, audience, playlist, captions and thumbnail.</li>
+<li>Schedules publication with YouTube's own scheduling (<code>publishAt</code>).</li>
+<li>Posts the channel's own comment under its videos, and short template replies to viewer comments on its own videos.</li>
+<li>Shows read-only YouTube Analytics reports for the operator's channels: views, watch time, retention, subscribers, countries.</li>
+</ul>
+<h2>Google account access</h2>
+<p>The app uses Google OAuth 2.0 (desktop flow with PKCE and a local loopback redirect) and requests these scopes:</p>
+<table><tr><th>Scope</th><th>Used for</th></tr>
+<tr><td><code>youtube.upload</code></td><td>Uploading the operator's videos.</td></tr>
+<tr><td><code>youtube.force-ssl</code></td><td>Reading the channel and its uploads; updating video metadata, playlists, captions and thumbnails; posting and replying to comments on the channel's own videos.</td></tr>
+<tr><td><code>yt-analytics.readonly</code></td><td>Read-only analytics reports for the operator's own channels.</td></tr></table>
+<p>Details on how this data is handled are in the <a href="privacy.html">Privacy Policy</a>.</p>
+<footer class="mut">Contact: <a href="https://github.com/marwendrididesigner/youtube-publisher/issues">github.com/marwendrididesigner/youtube-publisher/issues</a><br>
+This app uses YouTube API Services. See the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</footer>
+</main></body></html>

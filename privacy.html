@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy | THE NEXT WHY Publisher</title><link rel="stylesheet" href="style.css"></head><body><main>
+<header><nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a></nav></header>
+<h1>Privacy Policy</h1>
+<p class="mut">THE NEXT WHY Publisher. Effective December 14, 2026.</p>
+
+<h2>1. Who uses the app</h2>
+<p>THE NEXT WHY Publisher ("the app") is a private Windows desktop tool. Its only user is the channel owner, who authorizes it for their own YouTube channels (THE NEXT WHY and THE NEXT SKILL). The app is not offered to the public and has no web service or user accounts.</p>
+
+<h2>2. Data the app accesses</h2>
+<p>With the operator's permission granted through Google OAuth, the app accesses:</p>
+<ul>
+<li><b>Channel information:</b> channel ID, title, handle, thumbnail URL and subscriber and video counts, used to confirm that the correct channel is connected.</li>
+<li><b>The channel's own videos:</b> titles, descriptions, tags, privacy status, scheduled time, duration, processing status, playlists, captions and thumbnails, used to upload, schedule and verify videos.</li>
+<li><b>Comments on the channel's own videos:</b> comment ID, text and author display name, used to choose a short template reply. Replies are chosen by fixed local rules. Comment content is not sent to any AI service or third party.</li>
+<li><b>YouTube Analytics (read-only):</b> aggregated channel and video metrics such as views, watch time, average view duration, audience retention, subscribers gained and lost, likes, shares and country. These reports are aggregated; they do not identify individual viewers.</li>
+</ul>
+<p>Scopes requested: <code>https://www.googleapis.com/auth/youtube.upload</code>, <code>https://www.googleapis.com/auth/youtube.force-ssl</code>, <code>https://www.googleapis.com/auth/yt-analytics.readonly</code>.</p>
+
+<h2>3. How the data is used</h2>
+<p>The data is used only to provide the app's functions for the operator's own channels: publishing and scheduling videos, verifying uploads, replying to comments and showing analytics to the operator. It is not used for advertising, profiling, or training machine-learning models, and it is never sold.</p>
+
+<h2>4. Storage and security</h2>
+<ul>
+<li>All data stays on the operator's computer, in the Windows user profile folder <code>%LOCALAPPDATA%\TheNextWhyPublisher\</code>.</li>
+<li>OAuth tokens and the OAuth client secret are encrypted with the Windows Data Protection API (DPAPI), so only the same Windows user can read them.</li>
+<li>The OAuth sign-in uses PKCE and a temporary loopback address (<code>127.0.0.1</code>). The local dashboard is served only on <code>127.0.0.1</code>.</li>
+<li>Network traffic goes only to Google over HTTPS (<code>accounts.google.com</code>, <code>oauth2.googleapis.com</code>, <code>www.googleapis.com</code>, <code>youtubeanalytics.googleapis.com</code>).</li>
+</ul>
+
+<h2>5. Sharing</h2>
+<p>The app does not share, transfer or disclose Google user data to anyone. The developer runs no server that receives it.</p>
+
+<h2>6. Retention and deletion</h2>
+<ul>
+<li><b>OAuth tokens</b> are kept until access is revoked or the operator authorizes again, which replaces them. A token Google reports as revoked or expired is no longer used.</li>
+<li><b>Video and channel status and analytics results</b> are kept in local state files and refreshed on a schedule: analytics at most every 6 hours, and per-video retention every 24 hours until final.</li>
+<li><b>Logs</b> rotate automatically at 5 MB, and only the three most recent files are kept.</li>
+<li><b>Comment-reply records</b> keep the comment ID and the action taken. A local activity log keeps short excerpts of the comments answered and of the replies posted. Comments older than 10 days are never answered.</li>
+<li>Deleting the folder <code>%LOCALAPPDATA%\TheNextWhyPublisher\</code> permanently removes all locally stored data.</li>
+</ul>
+
+<h2>7. Revoking access</h2>
+<p>Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> (Security &gt; Third-party apps &amp; services). After revocation the app makes no further requests for that channel until it is authorized again.</p>
+
+<h2>8. Google API Services User Data Policy</h2>
+<p>The app's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. This app uses YouTube API Services. See the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>9. Children</h2>
+<p>The app is a private tool for the channel owner and is not directed at children.</p>
+
+<h2>10. Changes and contact</h2>
+<p>Changes to this policy are published on this page with a new effective date. Questions: <a href="https://github.com/marwendrididesigner/youtube-publisher/issues">github.com/marwendrididesigner/youtube-publisher/issues</a>.</p>
+<footer class="mut"><a href="./">THE NEXT WHY Publisher</a></footer>
+</main></body></html>
